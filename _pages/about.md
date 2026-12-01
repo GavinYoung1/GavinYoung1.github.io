@@ -54,6 +54,18 @@ If you are seeking any form of **academic cooperation** on person reidentificati
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI27.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Reconciling Viewpoint Invariance and Equivariance in Viewpoint-Conditioned Composed Video Retrieval]()
+
+Haitian Zheng, Yulin Zhang, Hao Li, **Zhengwei Yang\***, Harry Yang, Zheng Wang*
+  
+[**Code**]() 
+-  This work introduces RelViewBench, the first viewpoint-conditioned composed video retrieval benchmark, to evaluate language-guided camera viewpoint shifts while preserving event semantics. It further proposes IRAR, which combines viewpoint-invariant event retrieval with instruction-conditioned angular reranking, improving R@1 from 9.0% to 29.9%.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV 2025</div><img src='images/IJCV25.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -61,7 +73,7 @@ If you are seeking any form of **academic cooperation** on person reidentificati
 
 **Zhengwei Yang\***, Huilin Zhu\*, Nan Lei, Basura Fernando, Zheng Wang
 
-[**Code**]() <strong><span class='show_paper_citations' data='xKVIwtEAAAAJ:Y0pCki6q_DkC'></span></strong>
+[**Code**]() 
 -  This work constructs a clothing indication VLP pipeline to efficiently capture clothing semantics and employs causality analysis to purify the relationship between learned visual features and intrinsic identity representation from two causal aspects.
 
 </div>
@@ -74,7 +86,7 @@ If you are seeking any form of **academic cooperation** on person reidentificati
 
 **Zhengwei Yang**, Meng Lin, Xian Zhong, Yu Wu, Zheng Wang
 
-[**Code**](https://github.com/BoomShakaY/AIM-CCReID) <strong><span class='show_paper_citations' data='xKVIwtEAAAAJ:Y0pCki6q_DkC'></span></strong>
+[**Code**](https://github.com/BoomShakaY/AIM-CCReID) 
 -  The first work introduces causality to cloth-changing person ReID, and proposes a causality-based Auto-Intervention Model (AIM) to mitigate clothing bias for robust cloth-changing person ReID.
 
 </div>
@@ -86,13 +98,12 @@ If you are seeking any form of **academic cooperation** on person reidentificati
 
 **Zhengwei Yang**, Xian Zhong, Zhun Zhong, Hong Liu, Zheng Wang, Shin'Ichi Satoh
 
-[**Code**](https://github.com/BoomShakaY/Win-CCReID) <strong><span class='show_paper_citations' data='xKVIwtEAAAAJ:Tyk-4Ss8FVUC'></span></strong>
+[**Code**](https://github.com/BoomShakaY/Win-CCReID) 
 -  This paper introduces an Auxiliary-free Competitive IDentification (ACID) model. It achieves a win-win situation by enriching the identity-preserving information conveyed by the appearance and structure features while maintaining holistic efficiency. 
 
 </div>
 </div>
-- [SocialMind: Multi-Agent Cognitive Modeling for Multimodal Social Reasoning](), Hao Li, Kai Feng, Zhengwei Yang, Hao Fei, Zheng Wang, **AAAI 2027**
-- [Reconciling Viewpoint Invariance and Equivariance in Viewpoint-Conditioned Composed Video Retrieval](), Haitian Zheng, Yulin Zhang, Hao Li, Zhengwei Yang, Harry Yang, Zheng Wang, **AAAI 2027**
+- [SocialMind: Multi-Agent Cognitive Modeling for Multimodal Social Reasoning](), Hao Li, Kai Feng, **Zhengwei** Yang, Hao Fei, Zheng Wang, **AAAI 2027**
 - [Text-Conditioned Static-Dynamic Composition for Composed Video Retrieval](), Yulin Zhang*, Haitian Zheng*, **Zhengwei Yang\***, Hao Li, Zheng Wang, **EMNLP Findings 2026**
 - [Contrastive-Generative-Contrastive: Neutralize Subjectivity in Sketch Re-identification](https://ieeexplore.ieee.org/abstract/document/11095736/), Zechao Hu, **Zhengwei Yang**, Hao Li, Zheng Wang, **TIFS 2025**
 - [From Language to Instance: Generative Visual Prompting for Zero-shot Camouflaged Object Detection](https://dl.acm.org/doi/10.1145/3746027.3755212), Zihou Zhang, Hao Li, **Zhengwei Yang**, Zechao Hu, Liang Li, Zheng Wang, **ACM MM 2025**
