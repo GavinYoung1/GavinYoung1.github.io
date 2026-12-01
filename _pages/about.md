@@ -54,7 +54,7 @@ If you are seeking any form of **academic cooperation** on person reidentificati
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI27.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI27.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Reconciling Viewpoint Invariance and Equivariance in Viewpoint-Conditioned Composed Video Retrieval]()
 
