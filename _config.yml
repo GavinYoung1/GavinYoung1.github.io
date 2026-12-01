@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Zhengwei Yang"
-description              : "Ph.D. at WHU AIM Lab"
+description              : " Associate Professor at Zhongnan University of Economics and Law"
 repository               : "GavinYoung1/GavinYoung1.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -24,11 +24,11 @@ author:
   name             : "Zhengwei Yang | 杨铮伟"
   avatar           : "images/android-chrome-192x192.png"
   bio              : "A solid start, gradual growth, and the steady pursuit of progress ❤️"
-  location         : "Singapore"
+  location         : "Wuhan China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=xKVIwtEAAAAJ"
-  email            : "yzw_aim@whu.edu.cn"
+  email            : "yzw@zuel.edu.cn"
   github           :  "BoomShakaY"
   researchgate     : "https://www.researchgate.net/profile/Zhengwei-Yang-8"
   uri              :
