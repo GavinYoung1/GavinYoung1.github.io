@@ -29,7 +29,7 @@ If you are seeking any form of **academic cooperation** on person reidentificati
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Two co-authored paper are accepted by AAAI 2027!
+- *2026.12*: &nbsp;🎉🎉 Three co-authored papers are accepted by AAAI 2027!
 - *2026.08*: &nbsp;🎉🎉 One co-authored paper is accepted by EMNLP Findings!
 - *2026.07*: &nbsp;🎉🎉 He joined Zhongnan University of Economics and Law! Step onto a new journey!
 - *2026.06*: &nbsp;🎉🎉 He graduated from Wuhan University. Congratulate him!
@@ -103,7 +103,8 @@ Haitian Zheng, Yulin Zhang, Hao Li, **Zhengwei Yang\***, Harry Yang, Zheng Wang*
 
 </div>
 </div>
-- [SocialMind: Multi-Agent Cognitive Modeling for Multimodal Social Reasoning](), Hao Li, Kai Feng, **Zhengwei** Yang, Hao Fei, Zheng Wang, **AAAI 2027**
+- [WildToM: Benchmarking Machine Theory of Mind in the Wild](), Hao Li, Weiyang Tian, Kai Feng, PENG Yanyi, Xiongwei Dang, **Zhengwei Yang**, Hao Fei, Zheng Wang, **AAAI 2027** 
+- [SocialMind: Multi-Agent Cognitive Modeling for Multimodal Social Reasoning](), Hao Li, Kai Feng, **Zhengwei Yang**, Hao Fei, Zheng Wang, **AAAI 2027** 
 - [Text-Conditioned Static-Dynamic Composition for Composed Video Retrieval](), Yulin Zhang*, Haitian Zheng*, **Zhengwei Yang\***, Hao Li, Zheng Wang, **EMNLP Findings 2026**
 - [Contrastive-Generative-Contrastive: Neutralize Subjectivity in Sketch Re-identification](https://ieeexplore.ieee.org/abstract/document/11095736/), Zechao Hu, **Zhengwei Yang**, Hao Li, Zheng Wang, **TIFS 2025**
 - [From Language to Instance: Generative Visual Prompting for Zero-shot Camouflaged Object Detection](https://dl.acm.org/doi/10.1145/3746027.3755212), Zihou Zhang, Hao Li, **Zhengwei Yang**, Zechao Hu, Liang Li, Zheng Wang, **ACM MM 2025**
