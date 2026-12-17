@@ -16,7 +16,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-He is currently an Associate Professor at the School of Information and Engineering, Zhongnan University of Economics and Law. He received his Ph.D. degree from [AIM Lab](http://aim-nercms.whu.edu.cn/) at [National Engineering Research Center for Multimedia Software(国家多媒体软件工程技术研究中心)](http://multimedia.whu.edu.cn/) and [Wuhan University (武汉大学)](https://www.whu.edu.cn/), advised by [Prof. Zheng Wang](https://wangzwhu.github.io/home/). 
+He is currently an Associate Professor at the School of Information Engineering, Zhongnan University of Economics and Law. He received his Ph.D. degree from [AIM Lab](http://aim-nercms.whu.edu.cn/) at [National Engineering Research Center for Multimedia Software(国家多媒体软件工程技术研究中心)](http://multimedia.whu.edu.cn/) and [Wuhan University (武汉大学)](https://www.whu.edu.cn/), advised by [Prof. Zheng Wang](https://wangzwhu.github.io/home/). 
 He was a visiting Ph.D. student supervised by [Basura Fernando](https://basurafernando.github.io/) in [Agency for Science, Technology and Research (A*STAR) Singapore](https://www.a-star.edu.sg/).
 <!-- and cooperates with [Prof. SHOU, Zheng Mike](https://sites.google.com/view/showlab) in National University of Singapore (新加坡国立大学). -->
 He received his Master's and Bachelor's degrees from [Wuhan University of Technology](http://english.whut.edu.cn/), School of Computer Science and Artificial Intelligence, under the supervision of [Prof. Xian Zhong](https://xiangroup.github.io/).
@@ -25,10 +25,11 @@ His research interests include causal inference, computer vision, and retrieval.
 <!-- with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a>  -->
 He has also served as a reviewer of multiple conferences and journals, including CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, AAAI, ACM MM, TIP, TMM, IJCV, TPAMI, etc. 
 
-If you are seeking any form of **academic cooperation** on person reidentification and cross-modality retrieval, please feel free to email at [yzw_aim@whu.edu.cn](mailto:yzw_aim@whu.edu.cn).
+If you are seeking any form of **academic cooperation** on multi-event video understanding, cross-modality retrieval, and multi-agent systems, please feel free to email me at [yzw_aim@whu.edu.cn](mailto:yzw_aim@whu.edu.cn) or [yzw@zuel.edu.cn](mailto:yzw@zuel.edu.cn).
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One co-authored paper is accepted by ICLR 2027!
 - *2026.12*: &nbsp;🎉🎉 Three co-authored papers are accepted by AAAI 2027!
 - *2026.08*: &nbsp;🎉🎉 One co-authored paper is accepted by EMNLP Findings!
 - *2026.07*: &nbsp;🎉🎉 He joined Zhongnan University of Economics and Law! Step onto a new journey!
@@ -53,6 +54,18 @@ If you are seeking any form of **academic cooperation** on person reidentificati
 - *2021.03*: &nbsp;🎉🎉 One paper is accepted by ICME 2021!
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ICLR27.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+[Modeling Retrieval Intent from Video-Text Context for Composed Video Retrieval](https://openreview.net/forum?id=pUSAvpWvyZ)
+
+Yulin Zhang, **Zhengwei Yang\***, Haitian Zheng, Hao Li, Zechao Hu, Na Zheng, Zheng Wang*
+  
+[**Code**]() 
+-  This work introduces IC-CoVR, an intent-centric composed video retrieval framework that uses explicit intent to modify only the relevant content and implicit intent to preserve only what matters, reaching state-of-the-art results on FineCVR-1M and EgoCVR.
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/AAAI27.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
