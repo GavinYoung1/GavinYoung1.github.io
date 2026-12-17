@@ -55,7 +55,7 @@ If you are seeking any form of **academic cooperation** on multi-event video und
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ICLR27.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ICLR27_line.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [Modeling Retrieval Intent from Video-Text Context for Composed Video Retrieval](https://openreview.net/forum?id=pUSAvpWvyZ)
 
